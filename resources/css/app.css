@@ -1,0 +1,85 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Inter', 'Segoe UI', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --color-brand-50: #eef2ff;
+    --color-brand-100: #e0e7ff;
+    --color-brand-200: #c7d2fe;
+    --color-brand-500: #4f46e5;
+    --color-brand-600: #4338ca;
+    --color-brand-700: #3730a3;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    color: #0f172a;
+    background-color: #eef1fa;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Custom slim scrollbars */
+.slim-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+.slim-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+.slim-scroll::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.28);
+    border-radius: 9999px;
+}
+.slim-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(79, 70, 229, 0.5);
+}
+
+/* Blue / Indigo Gradient Executive Primitives */
+.r365-input {
+    @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 placeholder-slate-400 transition focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/15;
+}
+.r365-label {
+    @apply mb-1 block text-xs font-semibold text-slate-600;
+}
+.r365-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:from-indigo-700 hover:to-violet-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 disabled:cursor-not-allowed disabled:opacity-50;
+}
+.r365-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-indigo-100 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-[0_1px_2px_rgba(28,29,82,0.04)] transition hover:border-indigo-200 hover:bg-indigo-50/50 hover:text-indigo-900 focus:outline-none focus:ring-2 focus:ring-indigo-200;
+}
+.r365-btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-rose-500 to-pink-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:from-rose-600 hover:to-pink-700 focus:outline-none focus:ring-2 focus:ring-rose-500/30;
+}
+.r365-card {
+    @apply rounded-2xl border border-indigo-100/70 bg-white shadow-[0_2px_10px_rgba(28,29,82,0.04)];
+}
+.r365-card-dark {
+    @apply rounded-2xl border border-indigo-900 bg-gradient-to-br from-[#14143a] via-[#1c1d52] to-[#312e81] text-white shadow-[0_6px_20px_rgba(28,29,82,0.22)];
+}
+.r365-th {
+    @apply px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-slate-500 whitespace-nowrap;
+}
+.r365-td {
+    @apply px-4 py-3.5 text-sm text-slate-700;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: #ffffff !important;
+    }
+}

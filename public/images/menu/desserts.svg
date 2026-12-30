@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="480" height="360">
+  <defs>
+    <linearGradient id="g_desserts" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#g_desserts)"/>
+  <circle cx="205" cy="28" r="46" fill="#F9A8D4" opacity="0.22"/>
+  <circle cx="32" cy="158" r="38" fill="#F9A8D4" opacity="0.2"/>
+  <path d="M72 114 L168 114 L158 144 L82 144 Z" fill="#BE185D"/><path d="M78 114 Q78 78 120 78 Q162 78 162 114 Z" fill="#F9A8D4" stroke="#BE185D" stroke-width="4"/><circle cx="120" cy="66" r="12" fill="#E11D48"/><path d="M120 54 Q134 40 144 46" stroke="#16A34A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="120" y="166" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#BE185D" text-anchor="middle" opacity="0.8">DESSERT</text>
+</svg>

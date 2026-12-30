@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="480" height="360">
+  <defs>
+    <linearGradient id="g_rice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#g_rice)"/>
+  <circle cx="205" cy="28" r="46" fill="#FDBA74" opacity="0.22"/>
+  <circle cx="32" cy="158" r="38" fill="#FDBA74" opacity="0.2"/>
+  <path d="M50 110 C50 155, 190 155, 190 110 Z" fill="#EA580C"/><path d="M62 110 Q90 68 120 75 Q150 68 178 110 Z" fill="#FFFFFF" stroke="#EA580C" stroke-width="4"/><circle cx="105" cy="95" r="3" fill="#EA580C"/><circle cx="122" cy="88" r="3" fill="#FDBA74"/><circle cx="138" cy="96" r="3" fill="#EA580C"/><path d="M90 62 Q95 48 90 38" stroke="#FDBA74" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M120 58 Q125 44 120 34" stroke="#FDBA74" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M150 62 Q155 48 150 38" stroke="#FDBA74" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="120" y="166" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#EA580C" text-anchor="middle" opacity="0.8">RICE</text>
+</svg>

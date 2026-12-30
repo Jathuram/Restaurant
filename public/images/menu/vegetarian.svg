@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="480" height="360">
+  <defs>
+    <linearGradient id="g_vegetarian" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="180" rx="16" fill="url(#g_vegetarian)"/>
+  <circle cx="205" cy="28" r="46" fill="#86EFAC" opacity="0.22"/>
+  <circle cx="32" cy="158" r="38" fill="#86EFAC" opacity="0.2"/>
+  <path d="M68 108 C68 150, 172 150, 172 108 Z" fill="#15803D"/><path d="M120 108 C90 108, 72 78, 92 52 C112 58, 122 80, 120 108 Z" fill="#16A34A"/><path d="M120 108 C150 108, 168 78, 148 52 C128 58, 118 80, 120 108 Z" fill="#22C55E"/><path d="M120 108 L120 44" stroke="#15803D" stroke-width="4" stroke-linecap="round"/>
+  <text x="120" y="166" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#15803D" text-anchor="middle" opacity="0.8">VEG</text>
+</svg>
