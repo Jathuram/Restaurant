@@ -49,11 +49,11 @@ if (\App\Models\User::count() === 0 && $branch) {
 
 if (\App\Models\MeasurementUnit::count() === 0) {
     foreach ([
-        ["name" => "Kilogram", "symbol" => "kg", "type" => "weight", "is_base" => true],
-        ["name" => "Gram", "symbol" => "g", "type" => "weight", "is_base" => false],
-        ["name" => "Litre", "symbol" => "L", "type" => "volume", "is_base" => true],
-        ["name" => "Millilitre", "symbol" => "ml", "type" => "volume", "is_base" => false],
-        ["name" => "Piece", "symbol" => "pcs", "type" => "count", "is_base" => true],
+        ["name" => "Kilogram", "symbol" => "kg", "unit_type" => "weight", "is_base" => true],
+        ["name" => "Gram", "symbol" => "g", "unit_type" => "weight", "is_base" => false],
+        ["name" => "Litre", "symbol" => "L", "unit_type" => "volume", "is_base" => true],
+        ["name" => "Millilitre", "symbol" => "ml", "unit_type" => "volume", "is_base" => false],
+        ["name" => "Piece", "symbol" => "pcs", "unit_type" => "count", "is_base" => true],
     ] as $u) {
         \App\Models\MeasurementUnit::firstOrCreate(["symbol" => $u["symbol"]], $u);
     }
